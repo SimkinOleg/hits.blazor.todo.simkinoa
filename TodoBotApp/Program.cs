@@ -69,6 +69,7 @@ namespace TodoServerApp
 
             app.MapAdditionalIdentityEndpoints();
 
+
             app.Run();
         }
     }
